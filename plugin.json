@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "skills-pack",
   "displayName": "Skills Pack",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "18 reusable skills for Content Rewards clipping, campaign research, Notion/Drive saving and AntiGem setup.",
   "suggestedPrompts": [
     "Use the content-rewards-ranking-3day skill to build today's US 3-day campaign report",
@@ -10,5 +10,11 @@
     "Use the save-prompt-as-asset skill to save a prompt I paste"
   ],
   "repository": "https://github.com/chridalife/skills-plugin",
-  "keywords": ["content-rewards", "clipping", "notion", "google-drive", "antigem"]
+  "keywords": [
+    "content-rewards",
+    "clipping",
+    "notion",
+    "google-drive",
+    "antigem"
+  ]
 }
