@@ -1,26 +1,22 @@
 ---
 name: content-rewards-ranking-20day
-description: Rank every qualifying organic TikTok clipping campaign launched in the last 20 days on Content Rewards by CPM, then views, then remaining budget, pick the TOP 3, then save the report in Notion and Drive inside the Project named in [PROJECT], replacing the previous report of the same prompt.
+description: "Rank every qualifying Content Rewards TikTok clipping campaign launched in the last 20 days, read its rules, pick a TOP 3 by expected payout, and save the report to Notion and Drive."
 ---
 
-# Content Rewards campaign ranking report (20-DAY MODE)
+TASK: Content Rewards campaign ranking report (20-DAY MODE)
 
-## When to use it
-
-Rida asks for the Content Rewards ranking report in 20-day mode: every qualifying organic TikTok clipping campaign launched today plus the previous 19 days, ranked, then the TOP 3, then the report saved in Notion and in Drive inside the Project named in [PROJECT]. TARGET DAY is automatic: check today's real date, month and year yourself; he never gives the date. Use his authenticated Content Rewards account and the Discover page with sort=newest.
-
-## Input and scope
+TARGET DAY: automatic. Use today's real date, month and year (check it yourself, never assume). I never need to tell you the date.
 
 INPUT:
 - [PROJECT]: اسم البروجي فـ Notion و Drive فين يتحفظ التقرير. إلا خليتيها خاوية، استعمل 💰 Winning Campaigns USA 2026
 
 GOAL: give me ALL the campaigns that qualify, ranked (10 is only a reference number, not a requirement), then the TOP 3 best of them.
 
-SOURCE: use my authenticated Content Rewards account. Open https://contentrewards.com/c/discover/clipping?section=for-you&sort=newest and find genuine organic TikTok clipping campaigns launched in the last 20 days: today + the previous 19 days, even if the window crosses into the previous month or year. Use the real launch date, not the last update date. Search the FULL window, every single day. Ignore anything older than 20 days.
+SOURCE: use my authenticated Content Rewards account. Open https://contentrewards.com/c/discover/clipping?section=for-you&sort=newest and find genuine organic TikTok clipping campaigns launched in the last 20 days: today + the previous 19 days, even if the window crosses into the previous month or year. Use the real launch date, not the last update date. Search the FULL window, every single day, and ignore anything older than 20 days.
 
 INTERESTS: I have no fixed niches. What I want is a content type, and the ones I name are examples, not a closed list: podcast clips, AI content, streamers. You must add other content types yourself that are just as good, and then pick the strongest campaigns. Judge a content type on this: it has real views on TikTok, the campaign pays well, it is easy and fast to edit, it works almost automatically with little effort, the rules are simple with nothing tricky, and there is no copyright or unoriginal-content risk.
 
-CONTENT TYPE EXCLUSION (hard, not a preference): never include a campaign whose source material is a trailer, movie trailer, game trailer, cinematic or announce trailer, official studio or brand promo, or any official marketing asset. That is copyrighted and counts as unoriginal on TikTok. If the only material is a trailer or an official promo, do not rank it even if it passes every numeric filter. Put it in Not verified with the reason: trailer / official promo content.
+CONTENT TYPE EXCLUSION (hard, not a preference): never include a campaign whose source material is a trailer, movie trailer, game trailer, cinematic or announce trailer, official studio or brand promo, or any official marketing asset. That is copyrighted and counts as unoriginal on TikTok. If the only material is a trailer or an official promo, do not rank it even if it passes every numeric filter. Do not rank it and do not include it anywhere in the report.
 
 TRACTION: judge on TikTok first, meaning views and earnings on TikTok, then YouTube and Instagram.
 
@@ -31,31 +27,27 @@ EXCLUDE: ads and sponsored content (#Ad, paid-partnership labels), affiliate lin
 HARD REQUIREMENTS (all must be met, otherwise do not rank):
 - Campaign is open.
 - TikTok explicitly supported.
-- CPM or RPM verified at $0.50 or more.
+- CPM or RPM verified: $0.50 or more, with NO upper limit. Any CPM above $0.50 qualifies, however high it is. Never cap CPM and never treat any CPM as the maximum.
 - Remaining budget at least $1,000.
-- US-oriented campaign: judge it from the rules, the creator's content, language and online audience. If the rules state an audience percentage and/or countries, copy them exactly into the Audience line. If they state nothing, write "Not stated in the rules" and judge by the content. Do not exclude a campaign only because it states no percentage. Exclude it (Not verified) only if it clearly targets non-American audiences. My TikTok audience is mostly American.
+- US-oriented campaign: judge it from the rules, the creator's content, language and online audience. If the rules state an audience percentage and/or countries, copy them exactly into the Audience line. If they state nothing, write "Not stated in the rules" and judge by the content. Do not exclude a campaign only because it states no percentage. Exclude it only if it clearly targets non-American audiences. My TikTok audience is mostly American.
 - Clipping and republishing allowed; no TikTok policy or copyright risk.
 - Max payout per clip (or per creator) at least $100.
-- TRACTION CHECK (mandatory): search the internet and social media (TikTok, YouTube, Instagram, X, Reddit, Google) for the campaign's creator/show/topic. Use only numbers you actually saw. No numbers found: write "غير مذكور" and do not rank it.
+- TRACTION CHECK (mandatory): search the internet and social media (TikTok, YouTube, Instagram, X, Reddit, Google) for the campaign's creator/show/topic. Use only numbers you actually saw. No numbers found: write "Not stated". If the campaign itself has 0 views but its creator or source has real traction, you may still rank it and write "0 views on the campaign".
 
-COMPETITION (soft preference, never an exclusion): a campaign that is new and has few clippers is better for me: I post earlier, and my clip is less likely to look like what everyone else already posted, which protects me from TikTok's unoriginal content rules. When two campaigns are close on CPM and views, prefer the one with fewer Clippers and the more recent Launched date, and say so in the reasoning.
+COMPETITION (soft preference, never an exclusion): a campaign that is new and has few clippers is better for me: I post earlier, and my clip is less likely to look like what everyone else already posted, which protects me from TikTok's unoriginal content rules. When two campaigns are close on CPM and views, prefer the one with fewer Clippers and the more recent Launched date, and say so in the reasoning. Down-rank, and warn in Key rules, any campaign whose minimum views to get paid is 10,000 or more, because my account is new. Down-rank any campaign that ends in less than 7 days.
 
-SOFT INFO (report them in Key rules, never exclude for them): minimum views to get paid, campaign end date, allowed clip length, payout method and whether it works from Morocco. Write "غير مذكور" if not stated.
+SOFT INFO (report them in Key rules, never exclude for them): minimum views to get paid, campaign end date, allowed clip length, payout method and whether it works from Morocco. Write "Not stated" if not stated.
 
 The owner's country is NOT a requirement.
 
-## Steps, in order
-
 STEPS:
-STEP 1: Open EVERY candidate from the window. If joining is needed to read its rules, join it yourself (one click, pre-approved) and read the full rules. Do not rank any campaign whose rules you did not read.
+STEP 1: Open EVERY candidate from the window. If joining is needed to read its rules, join it yourself (one click, pre-approved) and read the full rules. If the campaign is application-only and has no Join button, do not apply: note it in Key rules and keep going. Do not rank any campaign whose rules you did not read.
 STEP 2: Traction check on every campaign that passed the hard requirements.
-STEP 3: Rank from highest to lowest by CPM first, then by online views, then by remaining budget.
-STEP 4: Show ALL campaigns that qualify. Never pad, never cut, never invent.
-STEP 5: Choose the TOP 3 from the ranked list, one line of reasoning each with the numbers you saw. For each of the TOP 3, search and give 1 or 2 examples of similar videos that worked for other creators (link of each video + creator name + views you actually saw), as inspiration for the edit. After choosing the TOP 3, get the source for each of them: join the campaign if that is what it takes to open its resources, take the exact links, then leave it.
+STEP 3: Rank from highest to lowest by CPM first (CPM has no ceiling: the higher the CPM the higher it ranks), then by online views, then by remaining budget.
+STEP 4: Show ALL campaigns that qualify. Never pad, never cut, never invent. If no campaign qualifies, say so in one line and give the closest 3 with the reason each fell short.
+STEP 5: Choose the TOP 3 from the ranked list by expected payout (CPM x views you actually saw) plus few clippers, NOT by CPM alone. One line of reasoning each with the numbers you saw. For each of the TOP 3, search and give 1 or 2 examples of similar videos that worked for other creators (link of each video + creator name + views you actually saw), as inspiration for the edit. After choosing the TOP 3, get the source for each of them: join the campaign if that is what it takes to open its resources, take the exact links, then leave it.
 STEP 6: After the report, leave every campaign you joined only to read rules, one by one, and confirm my account is back to its previous state. Then ask me: "أشمن حملة بغيتي نبقة فيها؟" When I answer with a number, go straight to it, join it if needed, stay inside it, and confirm. Do not join or stay in any other campaign.
 STEP 7: Save and replace. After the report is done, save it in Notion and in Drive inside the Project named in [PROJECT]: a page in Notion with the full report, and a folder in Drive holding the TXT, the PDF and the links file. If an old report from this same prompt exists, send its Notion page and its Drive folder to trash, put the new one in its place, and confirm that only the new one remains. Never remove a report belonging to another prompt, and never touch anything outside that Project. Give me the Notion page link and the Drive folder link at the end of the answer.
-
-## Limits and progress
 
 NOT ALLOWED: connecting or changing my TikTok, connecting any account (like Clipping Culture), submitting clips, giving personal info, spending money, changing security settings. If one of these is needed, stop and ask me.
 
@@ -69,14 +61,10 @@ PROGRESS TRACKER (mandatory): after each STEP, send a short update in Moroccan D
 
 OUTPUT FORMAT (exact, character for character; no added, removed or renamed line):
 
-🎯 BEST CAMPAIGNS (20 DAYS) #[N]
+🎯 BEST CAMPAIGNS USA | 20 DAYS
 📅 Window: من [START] حتى [END] | 📊 Report Date: [D/M/YY] ✅
 
 شنو كاين هنا: كل حملة رابحة لقيتها فـ آخر 20 يوم، مرتبة من الأقوى للأضعف: CPM أولاً، من بعد Views online، من بعد Remaining.
-
-كيفاش كنقرا الحملة: كل حملة عندها نفس الحقول: Campaign Name · Campaign Niche · Launched · Budget · Remaining · CPM · Max payout · Audience · Views online · Source · Source link · Key rules · Platforms · Clippers · Earned · Campaign link.
-
-قاعدة الصفحة: كل رقم كيجي من الحملة نفسها ولا من مصدر رسمي. اللي ما كاينش كيتكتب "?" ولا "Not stated in the rules". ما كنخترعش و ما كنعمّرش الفراغ.
 
 🔎 Newest Niches: https://contentrewards.com/c/discover/clipping?section=for-you&sort=newest
 ▫️▫️▫️▫️▫️▫️▫️
@@ -88,6 +76,8 @@ OUTPUT FORMAT (exact, character for character; no added, removed or renamed line
 ▫️ Source: فين تلقى المحتوى اللي غادي تقطع منو، بالضبط: الروابط ولا المنصات اللي كيحددها القانون ديال الحملة
 ▫️ Source link: [direct link to the content the campaign is built on: the creator's own TikTok or YouTube video or profile]
 ▫️ علاش: [one line with the numbers you saw]
+▫️ إجباري | Mandatory: [hashtags · mentions · caption · link in bio · min views · clip length · platform · deadline]
+▫️ Edit: [سهل / متوسط / صعب · عدد المصادر]
 ▫️ Reference videos: [1-2 فيديوهات ناجحة ديال كريتورز آخرين + link ديال كل فيديو + views اللي شفتي]
 ▫️ Campaign link: [link]
 ━━━━━━━━━━━━━━
@@ -96,6 +86,8 @@ OUTPUT FORMAT (exact, character for character; no added, removed or renamed line
 ▫️ Source: فين تلقى المحتوى اللي غادي تقطع منو، بالضبط: الروابط ولا المنصات اللي كيحددها القانون ديال الحملة
 ▫️ Source link: [direct link to the content the campaign is built on: the creator's own TikTok or YouTube video or profile]
 ▫️ علاش: [one line with the numbers you saw]
+▫️ إجباري | Mandatory: [hashtags · mentions · caption · link in bio · min views · clip length · platform · deadline]
+▫️ Edit: [سهل / متوسط / صعب · عدد المصادر]
 ▫️ Reference videos: [1-2 فيديوهات ناجحة ديال كريتورز آخرين + link ديال كل فيديو + views اللي شفتي]
 ▫️ Campaign link: [link]
 ━━━━━━━━━━━━━━
@@ -104,6 +96,8 @@ OUTPUT FORMAT (exact, character for character; no added, removed or renamed line
 ▫️ Source: فين تلقى المحتوى اللي غادي تقطع منو، بالضبط: الروابط ولا المنصات اللي كيحددها القانون ديال الحملة
 ▫️ Source link: [direct link to the content the campaign is built on: the creator's own TikTok or YouTube video or profile]
 ▫️ علاش: [one line with the numbers you saw]
+▫️ إجباري | Mandatory: [hashtags · mentions · caption · link in bio · min views · clip length · platform · deadline]
+▫️ Edit: [سهل / متوسط / صعب · عدد المصادر]
 ▫️ Reference videos: [1-2 فيديوهات ناجحة ديال كريتورز آخرين + link ديال كل فيديو + views اللي شفتي]
 ▫️ Campaign link: [link]
 ━━━━━━━━━━━━━━
@@ -126,22 +120,17 @@ OUTPUT FORMAT (exact, character for character; no added, removed or renamed line
 ▫️ Views online: [numbers and where you saw them]
 ▫️ Source: فين تلقى المحتوى اللي غادي تقطع منو، بالضبط: الروابط ولا المنصات اللي كيحددها القانون ديال الحملة
 ▫️ Source link: [direct link to the content the campaign is built on: the creator's own TikTok or YouTube video or profile]
-▫️ Key rules: [min views] · [end date] · [clip length] · [payout]
+▫️ Key rules: [min views] · [end date] · [clip length] · [payout] · [Public / Application]
+▫️ إجباري | Mandatory: [hashtags · mentions · caption · link in bio · min views · clip length · platform · deadline]
+▫️ Edit: [سهل / متوسط / صعب · عدد المصادر]
 ▫️ Platforms: TikTok ✓ [و زيد غير اللي مسموح فـ الحملة: YouTube ✓ / Instagram ✓، بلا ما تخترع]
 ▫️ Clippers: [number]
 ▫️ Competition: [few or many: عدد الـclippers + عمر الحملة بالأيام + نسبة البودجت الباقية]
-▫️ Earned: $[paid] (Top: غير مذكور في معلومات الحملة.)
+▫️ Earned: $[paid] (Top: Not stated in the campaign info.)
 ▫️ Campaign link: [link]
 ━━━━━━━━━━━━━━
 2. Campaign Open: 🟢
 [same fields]
-━━━━━━━━━━━━━━
-⛔ Not verified
-
-▫️ [campaign]: [reason]
-▫️ Campaign link: [link]
-
-## Output format and quality check
 
 FORMAT RULES:
 - Numbering is 1., 2., 3. ... to the end, one shape, no emoji numbers.
@@ -151,12 +140,14 @@ FORMAT RULES:
 - Launched = posting date only, English Mon D, YYYY, no time. Report Date = D/M/YY.
 - No RPM line: a verified RPM goes on the CPM line.
 - Audience uses "Not stated in the rules" exactly when the rules state nothing.
-- Earned's Top uses "غير مذكور في معلومات الحملة." never "hidden until you join".
-- Missing values: "غير مذكور في معلومات الحملة." or "Not stated in the rules" or "غير مذكور", never "?".
+- Earned's Top uses "Not stated in the campaign info." never "hidden until you join".
+- Missing values: "Not stated in the campaign info." or "Not stated in the rules" or "Not stated", never "?".
 - Platforms: TikTok ✓ دائماً، و زيد YouTube ✓ / Instagram ✓ غير إلا كانو مسموحين فـ rules ديال الحملة.
-- Reference videos: كل فيديو كيجي مع الـlink ديالو + اسم الكريتور + views اللي شفتي بيدك. بلا اختراع: لا link و لا رقم. إلا ما لقيتيش فيديو، كتب "غير مذكور".
-- Source: filled from the campaign's own resources. For the TOP 3 you may join to read them and then leave. For any other campaign, fill it only if it is visible without joining, otherwise write "غير مذكور". Never invent a link.
-- Source link: direct link to the content the campaign is built on (the creator's own TikTok or YouTube video or profile). Only a real link you actually saw, never invented; write "غير مذكور" when there is none.
+- إجباري: غير الشروط الإلزامية ديال الحملة، بلا شرح و بلا حشو. اللي ما كاينش كتب "Not stated".
+- Public / Application: كتب واش الحملة كتقبل Join دغيا (Public) ولا خاصك موافقة (Application). إلا كانت Application، قولها بلي خاص موافقة قبل ما تبدا.
+- Reference videos: كل فيديو كيجي مع الـlink ديالو + اسم الكريتور + views اللي شفتي بيدك. بلا اختراع: لا link و لا رقم. إلا ما لقيتيش فيديو، كتب "Not stated".
+- Source: filled from the campaign's own resources. For the TOP 3 you may join to read them and then leave. For any other campaign, fill it only if it is visible without joining, otherwise write "Not stated". Never invent a link.
+- Source link: direct link to the content the campaign is built on (the creator's own TikTok or YouTube video or profile). Only a real link you actually saw, never invented; write "Not stated" when there is none.
 - Competition: كتعطينا عدد الـclippers و عمر الحملة و نسبة البودجت الباقية، و كتفضلها فـ الترتيب ملي الجوج متقاربين فـ CPM و views.
 - اللي مسموح ليه يتحيد هو غير التقرير القديم ديال هاد البرومبت، و كيمشي لـTrash ماشي حذف نهائي.
 
@@ -168,12 +159,7 @@ QUALITY CHECK BEFORE DELIVERING:
 5. Numbering is consistent to the last campaign.
 6. No duplicated title and no duplicated Report Date.
 7. Every ranked campaign's rules were actually read.
-8. Every Not verified campaign has its reason and its link.
 
 DELIVERY: two files. The full report, and a links file where each campaign name is followed by its link on the next line, one campaign after another.
 
-## Done means
-
 DONE MEANS: التقرير كامل، مع TOP 3 و ملف اللينكات، الحساب رجع لحالو، التقرير محفوظ فـ Notion و فـ Drive داخل البروجي، و باقي غير التقرير الجديد، مع الروابط.
-
-The save stage is part of "done": the report is saved in Notion as a page and in Drive as a folder holding the TXT, the PDF and the links file, both inside the Project named in [PROJECT] (default 💰 Winning Campaigns USA 2026). If a report from this same prompt already exists there, its Notion page and its Drive folder go to the trash, the new one takes their place, and only the new one remains. Reports belonging to other prompts are never removed, and nothing outside that Project is touched. The Notion page link and the Drive folder link are part of the final answer.
