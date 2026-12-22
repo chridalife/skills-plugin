@@ -61,7 +61,7 @@ STEP 7, best 1 of the two, and why.
 STEP 8, the list of what I removed, one line each with the reason.
 
 STEP 9, save and replace
-After you give me the result, save it in Notion and in Drive inside the project in [PROJECT]: a Notion page with the full text, and a Drive folder holding the TXT, the PDF and the SKILL.md with the same text, plus a Google Doc with the same text.
+After you give me the result, save it in Notion and in Drive inside the project in [PROJECT]: a Notion page with the full text, and a Drive folder holding the TXT, the PDF and the SKILL.md with the same text, plus a Google Doc with the same text. The page and the folder are named 🏆 BEST PICKS | 3 Days + 20 Days | D/M/YY, the files are best-picks-3days-20days-D-M-YY.txt, .pdf and -SKILL.md, and the new page ends with a Files section in the same shape as my other pages: the line Files, then Drive folder, TXT, PDF, SKILL.md, Google Doc, each label carrying its real link.
 If an old result of this same prompt exists, send it to Trash and put the new one in its place, and confirm that only the new one remains.
 Do not remove a result belonging to another prompt, and do not touch anything outside that project.
 Give me the Notion page link and the Drive folder link at the end of the answer.
@@ -73,6 +73,7 @@ RULES
 - If a campaign's source is not verified, say so exactly.
 - Missing values use "Not stated", never "?".
 - The only thing allowed to be removed is the old result of this same prompt, and it goes to Trash, not a permanent delete.
+- If one of the two reports is empty, partial or missing, say it in one line and work with what is there. If fewer than 5 campaigns qualify, give the ones that do and say how many you found. Never pad to reach 5.
 - If any part of the save cannot be done, say it in one line and finish the rest.
 
 DONE MEANS: the full result (best 5, best 2, best 1, and the removed list), saved in Notion and Drive inside the project, with only the new result remaining, plus the links.
