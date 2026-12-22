@@ -11,6 +11,10 @@ PERMISSION RULE — this overrides everything else: before any important action,
 
 WATERMARK RULE: if the campaign requires its own logo, handle or links on the clip, use exactly what the PDF gives, in the position and size the PDF states, on every clip. If the PDF requires none, add no watermark of any kind, and never leave a watermark from another platform or from the source footage.
 
+CLIP LENGTH RULE: take the clip length from the PDF. If it gives a minimum and a maximum, stay inside them. If it gives only a minimum, aim for 60 to 62 seconds. If it gives nothing, ask me one question and stop.
+
+SOURCE DOWNLOAD RULE: YouTube links can be pulled with yt-dlp. TikTok and Instagram links cannot be pulled without a login, so do not try and do not pretend you did. If the campaign's only source material is on TikTok or Instagram, say it in one line and ask me for the files. Never claim a download that did not happen.
+
 RENDER SPEC — every candidate clip and the final render:
 - 1080x1920, 30 fps, H.264, 8 to 12 Mbps, AAC 128 kbps, 48 kHz.
 - Loudness: -14 LUFS integrated, true peak -1 dB, because TikTok turns down loud audio.
