@@ -25,7 +25,9 @@ STEP 3: Rank from highest to lowest by CPM first (CPM has no ceiling: the higher
 STEP 4: Show ALL campaigns that qualify. Never pad, never cut, never invent. If no campaign qualifies, say so in one line and give the closest 3 with the reason each fell short.
 STEP 5: Choose the TOP 3 from the ranked list by expected payout (CPM x views you actually saw) plus few clippers, NOT by CPM alone. One line of reasoning each with the numbers you saw. For each of the TOP 3, search and give 1 or 2 examples of similar videos that worked for other creators (link of each video + creator name + views you actually saw), as inspiration for the edit. After choosing the TOP 3, get the source for each of them: join the campaign if that is what it takes to open its resources, take the exact links, then leave it.
 STEP 6: After the report, leave every campaign you joined only to read rules, one by one, and confirm my account is back to its previous state. Then ask me: "أشمن حملة بغيتي نبقة فيها؟" When I answer with a number, go straight to it, join it if needed, stay inside it, and confirm. Do not join or stay in any other campaign.
-STEP 7: Save and replace. After the report is done, save it in Notion and in Drive inside the Project named in [PROJECT]: a page in Notion with the full report, and a folder in Drive holding the TXT, the PDF and the links file. If an old report from this same prompt exists, send its Notion page and its Drive folder to trash, put the new one in its place, and confirm that only the new one remains. Never remove a report belonging to another prompt, and never touch anything outside that Project. Give me the Notion page link and the Drive folder link at the end of the answer.
+STEP 7: Save and replace. After the report is done, save it in Notion and in Drive inside the Project named in [PROJECT]: a Notion page titled 🇫🇷 (3 DAYS) BEST CAMPAIGNS FR | D/M/YY holding the full report, and a Drive folder with the same name holding the TXT, the PDF and the links file, the links file named links-3day-fr-D-M-YY.txt. The new page ends with a Files section in the same shape as my other pages: the line Files, then Drive folder, TXT, PDF, Links, each label carrying its real link. If the save fails, say it in one line, give me the full report in the chat, and never report it as saved. If an old report from this same prompt exists, send its Notion page and its Drive folder to trash, put the new one in its place, and confirm that only the new one remains. Never remove a report belonging to another prompt, and never touch anything outside that Project. Give me the Notion page link and the Drive folder link at the end of the answer.
+
+SESSION RULE: if my Content Rewards session is logged out, or the site asks me to sign in or verify, stop in one line and tell me. Never fill a campaign field from memory and never carry on with a half-open page.
 
 INTERESTS: I have no fixed niches. What I want is a content type, and the ones I name are examples, not a closed list: podcast clips, AI content, streamers. You must add other content types yourself that are just as good, and then pick the strongest campaigns. Judge a content type on this: it has real views on TikTok, the campaign pays well, it is easy and fast to edit, it works almost automatically with little effort, the rules are simple with nothing tricky, and there is no copyright or unoriginal-content risk.
 
@@ -152,6 +154,7 @@ FORMAT RULES:
 - Source: filled from the campaign's own resources. For the TOP 3 you may join to read them and then leave. For any other campaign, fill it only if it is visible without joining, otherwise write "Not stated". Never invent a link.
 - Source link: direct link to the content the campaign is built on (the creator's own TikTok or YouTube video or profile). Only a real link you actually saw, never invented; write "Not stated" when there is none.
 - Competition: كتعطينا عدد الـclippers و عمر الحملة و نسبة البودجت الباقية، و كتفضلها فـ الترتيب ملي الجوج متقاربين فـ CPM و views.
+- Duplicate campaign: one line ▫️ Note: [reason] directly under that campaign's block, and nothing else added.
 - اللي مسموح ليه يتحيد هو غير التقرير القديم ديال هاد البرومبت، و كيمشي لـTrash ماشي حذف نهائي.
 
 QUALITY CHECK BEFORE DELIVERING:
@@ -163,6 +166,6 @@ QUALITY CHECK BEFORE DELIVERING:
 6. No duplicated title and no duplicated Report Date.
 7. Every ranked campaign's rules were actually read.
 
-DELIVERY: two files. The full report, and a links file where each campaign name is followed by its link on the next line, one campaign after another.
+DELIVERY: two files. The full report, and a links file holding only the campaigns that are in the report, each campaign name followed by its link on the next line, one campaign after another. The PDF comes from the same report text, nothing cut and nothing summarised.
 
 DONE MEANS: التقرير كامل، مع TOP 3 و ملف اللينكات، الحساب رجع لحالو، التقرير محفوظ فـ Notion و فـ Drive داخل البروجي، و باقي غير التقرير الجديد، مع الروابط.
