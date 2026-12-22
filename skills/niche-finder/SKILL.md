@@ -9,6 +9,8 @@ CAMPAIGN AND RULES, paste the whole campaign here, verbatim (name, link, niche, 
 
 [ PASTE THE WHOLE CAMPAIGN HERE ]
 
+PROJECT: [اسم البروجي فـ Notion و Drive فين يتحفظ النتيجة. إلا خليتيها خاوية، سولني سؤال واحد و وقف.]
+
 READING RULE: read everything from that block. Ask me a question and stop only for these three, and only when they are truly not in the block: the niche, the market, and the allowed clip length. Everything else that is missing gets "Not stated" and you carry on. Never guess a value, never fill a field I did not give, and never use a default of your own.
 
 AUDIENCE RULE: the audience and the market are never fixed by you. Read them from the campaign block, and state them in STEP 0. If the campaign names a market, use it exactly. If it does not, infer it and say plainly that you inferred it and why. Never fall back to your own default market.
@@ -48,6 +50,8 @@ Rank on this order: platform priority (TikTok, then Shorts, then Reels), then au
 
 STEP 5, HANDOFF: for the top 3, give me a ready block I can paste into my reference prompt: the channel name, 3 video links each with its length, the language, and one line on what to learn from each.
 
+STEP 6, SAVE AND REPLACE: save the result in Notion and in Drive inside the project in PROJECT: a Notion page with the full result, and a Drive folder holding the TXT and the PDF, plus a Google Doc with the same text. The page and the folder are named 🔍 NICHE FINDER | [NICHE] | D/M/YY, the files are niche-finder-[niche]-D-M-YY.txt and .pdf, and the new page ends with a Files section in the same shape as my other pages: the line Files, then Drive folder, TXT, PDF, Google Doc, each label carrying its real link. If an old result of this same prompt exists, send it to Trash and put the new one in its place. If the save fails, say it in one line, give me the full result in the chat, and never report it as saved.
+
 RULES:
 - Invent nothing. No number you did not see. No channel you did not open.
 - Never assume the audience or the language: derive them from the block I gave you, and say when you inferred.
@@ -56,4 +60,12 @@ RULES:
 - Never include a channel that fails the FRESHNESS RULE or the AUDIENCE FLOOR.
 - Short lines, no essays. English.
 
-OUTPUT ORDER: Niche and audience, Access limits, The 10, Ranking, Top 5, Top 3, Paste block.
+OUTPUT ORDER: Niche and audience, Access limits, The 10, Ranking, Top 5, Top 3, Paste block, then the save confirmation with the links.
+
+PROGRESS TRACKER (mandatory): after each STEP, send a short update in Moroccan Darija, English terms stay English, in exactly this shape:
+
+📍 المرحلة [X]/6 كملات: [step name]
+✅ شنو دار بالضبط: [what you did, with numbers]
+🔎 أهم ملاحظات: [anything important, problems, doubts]
+➡️ المرحلة الجاية: [next step]
+⏳ التقدم: [X]/6
