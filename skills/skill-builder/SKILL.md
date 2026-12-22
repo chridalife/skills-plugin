@@ -13,6 +13,7 @@ INPUTS, I fill these before sending:
 - REFERENCE VIDEO LINKS: [1] [2] [3] ...
 - TARGET LENGTH: read it from the PDF (see TARGET LENGTH RULE)
 - PLATFORM: TikTok
+- PROJECT: [اسم البروجي فـ Notion و Drive فين يتحفظو الثلاثة. إلا خليتيها خاوية، سولني سؤال واحد و وقف.]
 
 PDF RULE: read the attached PDF first and extract everything from it: campaign name, link, niche, CPM, budget, minimum length, deadline, payout, every rule and restriction, banned content, submission window, the source material links I am allowed to cut from, and the audience requirement. Use only what the PDF says.
 
@@ -67,4 +68,16 @@ MOMENT RULE, for picking and ranking clips: the hook must land inside the first 
 
 STEP 5 SELF CHECK: list anything you could not verify, and any rule you had to leave open.
 
-OUTPUT: three blocks, in this order and nothing else: SKILL.md, ANTIGRAVITY PROMPT, RULES CHECKLIST. Everything in English. Keep my naming and never rename anything I named.
+STEP 6 SAVE: save the three blocks in Notion and in Drive inside the project in PROJECT: a Notion page with the full text of the three blocks, and a Drive folder holding the TXT, the PDF and the SKILL.md, plus a Google Doc with the same text. The page and the folder are named 🧠 SKILL BUILDER | [CAMPAIGN NAME] | D/M/YY, the files are skill-builder-[campaign]-D-M-YY.txt, .pdf and .md, and the new page ends with a Files section in the same shape as my other pages: the line Files, then Drive folder, TXT, PDF, SKILL.md, Google Doc, each label carrying its real link. If the save fails, say it in one line, give me the three blocks in the chat, and never report it as saved.
+
+OUTPUT: three blocks, in this order and nothing else: SKILL.md, ANTIGRAVITY PROMPT, RULES CHECKLIST. Then save them as STEP 6 says and give me the links.
+
+PROGRESS TRACKER (mandatory): after each STEP, send a short update in Moroccan Darija, English terms stay English, in exactly this shape:
+
+📍 المرحلة [X]/6 كملات: [step name]
+✅ شنو دار بالضبط: [what you did, with numbers]
+🔎 أهم ملاحظات: [anything important, problems, doubts]
+➡️ المرحلة الجاية: [next step]
+⏳ التقدم: [X]/6
+
+Everything in English. Keep my naming and never rename anything I named.
