@@ -13,6 +13,8 @@ TARGET DAY: automatic. Use today's real date, month and year (check it yourself,
 
 GOAL: build one complete and permanent reference for the campaign I chose, so that any problem that happens later while I am working on it can be checked against this file and fixed. Everything I need before I start posting must be inside it.
 
+SESSION RULE: if my Content Rewards session is logged out, or the site asks me to sign in or verify, stop in one line and tell me. Never fill a field from memory and never carry on with a half-open page.
+
 STEP 0 OLD REFERENCE CHECK AND REPLACE RULE: open the campaign link and identify the campaign. Then look in the Project named above, in Drive and in Notion, for any existing reference, whichever campaign it belongs to. Do not stop and do not ask: record every one you find now, with its link, its title and its date, so you can remove them all at STEP 4 and put the new reference in their place. If you find none, say so in one line and carry on.
 
 STEP 1 JOIN AND READ: open the campaign link on my authenticated Content Rewards account. If joining is needed to read the full rules, join it yourself (one click, pre-approved) and read everything: the rules page, the requirements, the payout section, and any linked page (Whop, reachclipping, the brand's page). Do not rank or write anything from memory. Stay inside this campaign: I am working on it, so do not leave it.
@@ -98,8 +100,9 @@ RULES FOR THE FILE:
 - Do not invent a rule, a number, a link or a hashtag.
 - Source comes only from the campaign's own resources or an official link it names. If the campaign gives no link, write "Not stated". Never invent a link.
 - The only thing you may remove is an old reference, of this campaign or of any other, and it goes to trash, never permanently destroyed.
+- If the campaign link is dead, not found, or clearly not the campaign I meant, say it in one line and ask me. Never build a reference from a guess.
 
-STEP 4 SAVE AND REPLACE: create a page for this reference in Notion inside the Project named above, with the title, the date, and the full reference in the page. Create the new Drive subfolder in that same Project, named after the campaign, and put the TXT, the PDF and the SKILL.md in it. Add a Google Doc with the same text. The four must contain the same text. Then send every old reference you recorded at STEP 0 to trash, whichever campaign it belonged to, keep nothing of them, and confirm that only the new reference remains in the Project, in Notion, in Drive and in Docs. Never touch anything outside the Project named above. Report exactly what was removed and what replaced it.
+STEP 4 SAVE AND REPLACE: create a page for this reference in Notion inside the Project named above, with the title, the date, and the full reference in the page. The page and the Drive subfolder are named 📌 Reference File | [CAMPAIGN NAME], and the new page ends with a Files section in the same shape as my other pages: the line Files, then Drive folder, TXT, PDF, SKILL.md, Google Doc, each label carrying its real link. Create the new Drive subfolder in that same Project, named after the campaign, and put the TXT, the PDF and the SKILL.md in it. Add a Google Doc with the same text. The four must contain the same text. Then send every old reference you recorded at STEP 0 to trash, whichever campaign it belonged to, keep nothing of them, and confirm that only the new reference remains in the Project, in Notion, in Drive and in Docs. Never touch anything outside the Project named above. Report exactly what was removed and what replaced it.
 
 STEP 5 CONFIRM THE ACCOUNT: confirm the account is joined to this campaign and to no other campaign that you joined for reading. Do not leave this campaign. Do not submit any clip. Do not spend anything.
 
